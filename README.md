@@ -88,7 +88,7 @@ LCS Services
 6. 15% : irrigation - monthly and just-in-time maintenance of irrigation system
 7. 1%  : fertilizing - scheduled 4 times a year
 8. 1%  : pesticides - scheduled 4 times a year
->Median LCS Weighted Value: **15.5%** (rounded to **16%**)
+>Average LCS Weighted Value: **12.5%**
 
 > **Note:** Several reports, detailed below, mistakenly use the term, **trimming**, in lieu of the correct term, **pruning**.
 
@@ -166,7 +166,7 @@ LCS Reports
 
 Financial Fraud
 ---------------
->The following calculations are based on the above 39 LCS reports, detailing LCS material breaches of contract with WPA homeowners. It is a rough estimate based on the **Median LCS Weighted Value** of **16%**. The true ***financial fraud*** rate is likely higher; but would require a detailed report for each of the 85 WPA homeowners.
+>The following calculations are based on the above 39 LCS reports, detailing LCS material breaches of contract with WPA homeowners. It is a rough estimate based on the **Average LCS Weighted Value** of **16%**. The true ***financial fraud*** rate is likely higher; but would require a detailed report for each of the 85 WPA homeowners.
 
 >As it relates to this homeowner, the ***average weighted value*** is ***30%***. See calculations below.
 * (Homeowner Annual LCS Cost * Annual LCS Fail Rate) * Average LCS Weighted Value = Homeowner Annual LCS Material Breach Cost
