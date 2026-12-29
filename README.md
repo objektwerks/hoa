@@ -277,7 +277,7 @@ Florida House Bill 657 (2026)
 
 >**Board Accountability:** Prohibits association boards from misusing funds to campaign against termination or unfairly blocking homeowner-requested meetings and records.
 
->Florida is regarded as the leading HOA fraud state in the country. And HB 657 would have helped HOA homeowners more readily fight HOA fraud.
+>Florida is regarded as the leading HOA fraud state in the country. And HB 657 would have helped HOA homeowners more readily fight HOA fraud. HB 657 will be reintroduced in the 2027 legislative session.
 
 Action
 ------
