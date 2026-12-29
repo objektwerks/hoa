@@ -166,7 +166,7 @@ LCS Reports
 
 Financial Fraud
 ---------------
->The following calculations are based on the above 39 LCS reports, detailing LCS material breaches of contract with WPA homeowners. It is a rough estimate based on the **Median LCS Weighted Value** of **16%**. The true ***financial fraud*** rate is likely much higher; but would require a detailed report for each of the 85 WPA homeowners.
+>The following calculations are based on the above 39 LCS reports, detailing LCS material breaches of contract with WPA homeowners. It is a rough estimate based on the **Median LCS Weighted Value** of **16%**. The true ***financial fraud*** rate is likely higher; but would require a detailed report for each of the 85 WPA homeowners.
 
 >As it relates to this homeowner, the ***average weighted value*** is ***25%***, with a ***median weighted value*** of ***35%***. See calculations below.
 * (Homeowner Annual LCS Cost * Annual LCS Fail Rate) * Median LCS Weighted Value = Homeowner Annual LCS Material Breach Cost
