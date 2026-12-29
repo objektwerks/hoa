@@ -159,7 +159,7 @@ LCS Reports
 39. Fail : 2026.5.26 : 20% : WPA edging; contract pruning frequency undefined
 40. Fail : The LCS continues to fail and damage property. Micro-management of LCS workers is still required to get fundamental LCS tasks completed.
 
-* Annual This Homeowner's Average LCS Weighted Value ( 986 / 39 ): **25%**
+* Annual This Homeowner's Average LCS Weighted Value ( 1166 / 39 ): **30%**
 * Annual LCS Pass Rate: **8%**
 * Annual LCS Fail Rate: **92%**
 >Detailed reports, with photos, available in evidence package.
