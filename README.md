@@ -184,7 +184,7 @@ Financial Fraud
 * $17,197.20 * 2.5 / 3.0 = **$42,993.00** / **51, 591.60**
 * $26,871.05 * 2.5 / 3.0 = **$67,177.63** / **80,613.15**
 * $37,619.30 * 2.5 / 3.0 = **$94,048.25** / **112,857.90**
->In other words, **85** WPA homeowners are being ***financially defrauded*** within a ***range*** of: **$17,197.20 to $37,619.30** in ***estimated*** LCS material breach costs for contractual LCS services not rendered on an annual basis. The current LCS vendor, Juniper, has been under contract with the WPA since January 2024. As of 2026, June, the ***estimated*** amount of ***financial fraud*** falls within a ***range*** of: **$42,993 to $94,048.25**.
+>In other words, **85** WPA homeowners are being ***financially defrauded*** within a ***range*** of: **$17,197.20 to $37,619.30** in ***estimated*** LCS material breach costs for contractual LCS services not rendered on an annual basis. The current LCS vendor, Juniper, has been under contract with the WPA since January 2024. As of 2026, June, the ***estimated*** amount of ***financial fraud*** falls within a ***range*** of: **$42,993 to $112,857.90**.
 
 Analysis
 --------
