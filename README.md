@@ -173,7 +173,7 @@ Financial Fraud
 >As it relates to this homeowner, the **Average LCS Weighted Value** is **30%**. See calculations below.
 * (Homeowner Annual LCS Cost * Annual LCS Fail Rate) * Average LCS Weighted Value = Homeowner Annual LCS Material Breach Cost
 * ($1,374.48 * .92) * .125 = **$158.07**
-* ($1,374.48 * .92) * .30 = **$379.36** ( using this homeowner's average weighted value )
+* ($1,374.48 * .92) * .30 = **$379.36** ( using this homeowner's average LCS weighted value )
 
 * Homeowner Annual LCS Material Breach Cost * Total Homeowners = Annual LCS Material Breach Cost
 * $158.07 * 85 = **$13,435.95**
