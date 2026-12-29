@@ -162,8 +162,8 @@ LCS Reports
 40. Fail : 2026.6.1 - 2026.12.31 : The LCS continues to fail and damage property. Micro-management of LCS workers, by WPA homeowners, when possible, is still required to get fundamental LCS tasks completed. Even then, success is not guaranteed.
 
 * Annual This Homeowner's Average LCS Weighted Value ( 1166 / 39 ): **30%**
-* Annual LCS Pass Rate: **8%** (7 months later, ending this December, this pass rate would be lower)
-* Annual LCS Fail Rate: **92%** (7 months later, ending this December, this fail rate would be higher)
+* Annual LCS Pass Rate: **8%** ( 7 months later, ending this December, this pass rate would be lower )
+* Annual LCS Fail Rate: **92%** ( 7 months later, ending this December, this fail rate would be higher )
 >Detailed reports, with photos, available in evidence package.
 
 Financial Fraud
@@ -186,7 +186,7 @@ Financial Fraud
 
 >During the past 2.5 years, the WPA, GPS and LCS have ***financially defrauded*** WPA homeowners an ***estimated range*** of: **$33,589.88 to $80,614.00**.
 
->During the past 3 years, the WPA, GPS and LCS have ***financially defrauded*** WPA homeowners an ***estimated range*** of: **$40,307.85 to $96,736.80** for **3 years**.
+>During the past 3 years, the WPA, GPS and LCS have ***financially defrauded*** WPA homeowners an ***estimated range*** of: **$40,307.85 to $96,736.80**.
 
 Analysis
 --------
