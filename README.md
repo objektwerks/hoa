@@ -178,9 +178,9 @@ Financial Fraud
 * $379.36 * 85 = **$32,245.60** ( using this homeowner's annual average LCS material breach cost )
 
 * Annual LCS Material Breach Cost * Juniper Contract Duration in Years = LCS Material Breach Cost
-* $17,197.20 * 2.5 (3.0) = **$42,993.00** (**$51, 591.60**)
+* $13,435.95 * 2.5 (3.0) = **$42,993.00** (**$51, 591.60**)
 * $32,245.60 * 2.5 (3.0) = **$80,614.00** (**$96,736.80**)
->Annually the WPA, GPS and LCS have ***financially defrauded*** WPA homeowners an ***estimated range*** of: **$17,197.20 to $32,245.60**.
+>Annually the WPA, GPS and LCS have ***financially defrauded*** WPA homeowners an ***estimated range*** of: **$13,435.95 to $32,245.60**.
 
 >During the past 2.5 to 3 years, the WPA, GPS and LCS have  ***financially defrauded*** WPA homeowners an ***estimated range*** of: **$42,993 to $80,614.00** for 2.5 years and **$51, 591.60 to $96,736.80** for 3 years.
 
