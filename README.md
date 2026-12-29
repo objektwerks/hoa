@@ -186,7 +186,7 @@ Financial Fraud
 * $37,619.30 * 2.5 / 3.0 = **$94,048.25** / **$112,857.90**
 >Annually the WPA, GPS and LCS have ***financially defrauded*** WPA homeowners an ***estimated range*** of: **$17,197.20 to $37,619.30**.
 
->During the past 3 years, the LCS vendor, Juniper, has been under contract with the WPA since January 2024. As of December 2026, the ***estimated*** amount of ***financial fraud*** falls within an ***estimated range*** of: **$42,993 to $112,857.90**.
+>During the past 3 years, the WPA, GPS and LCS have  ***financially defrauded*** WPA homeowners an ***estimated range*** of: **$42,993 to $112,857.90**.
 
 Analysis
 --------
