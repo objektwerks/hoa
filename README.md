@@ -125,10 +125,10 @@ LCS Reports
 5. Fail : 2025.6.30 : 30% : property damage, WPA pruning, trimming
 6. Fail : 2025.7.9 : 30% : WPA pruning, trimming
 7. Fail : 2025.7.14 : 40% : property damage, WPA trimming, mowing
-8. Fail : 2025.7.23 : 0% : WPA mowing, trimming
+8. Fail : 2025.7.23 : 40% : WPA trimming, mowing
 9. **Pass** : 2025.7.29 : 0%
 10. Fail : 2025.8.6 : 30% : WPA trimming, mowing
-11. Fail : 2025.8.13 : 0% : WPA trimming, mowing
+11. Fail : 2025.8.13 : 40% : WPA trimming, mowing
 12. Fail : 2025.8.20 : 20% : WPA edging, mowing
 13. Fail : 2025.8.29 : 30% : WPA mowing, edging, trimming due to heavy rains
 14. Fail : 2025.9.3 : 20% : WPA pruning ( no photos )
@@ -141,13 +141,13 @@ LCS Reports
 21. Fail : 2025.10.21 : 20%
 22. **Pass** : 2025.10.28 : 0%
 23. **Pass** : 2025.11.3 : 0% : WPA pruning of plant/tree tops needs to be addressed
-24. Fail : 2025.11.17 : 0% : WPA edging
+24. Fail : 2025.11.17 : 20% : WPA edging
 25. Fail : 2025.11.18 - 2026.2.5 : 20% : WPA edging, pruning ( unstructured reporting period )
 26. Fail : 2026.2.10 : 20% : WPA edging
 27. Fail : 2026.2.24 : 20% : WPA edging
 28. Fail : 2026.3.10 : 30% : WPA edging, trimming
 29. Fail : 2026.3.18 : 30% : issues with GPS work orders; edging, culverts resolved ( unstructured reporting period )
-30. Fail : 2026.3.24 : 0% : WPA mowing, edging, trimming ( unstructured reporting period )
+30. Fail : 2026.3.24 : 60% : WPA mowing, edging, trimming ( unstructured reporting period )
 31. Fail : 2026.3.31 : 50% : WPA mowing, edging
 32. Fail : 2026.4.9 : 50% : WPA mowing, edging; contract pruning frequency undefined
 33. Fail : 2026.4.14 : 50% : WPA mowing, edging; contract pruning frequency undefined
@@ -160,7 +160,6 @@ LCS Reports
 40. Fail : The LCS continues to fail and damage property. Micro-management of LCS workers is still required to get fundamental LCS tasks completed.
 
 * Annual This Homeowner's Average LCS Weighted Value ( 986 / 39 ): **25%**
-* Annual This Homeowner's Median LCS Weighted Value ( 0 - 70 ): **35%**
 * Annual LCS Pass Rate: **8%**
 * Annual LCS Fail Rate: **92%**
 >Detailed reports, with photos, available in evidence package.
@@ -173,20 +172,17 @@ Financial Fraud
 * (Homeowner Annual LCS Cost * Annual LCS Fail Rate) * Median LCS Weighted Value = Homeowner Annual LCS Material Breach Cost
 * ($1,374.48 * .92) * .16 = **$202.32**
 * ($1,374.48 * .92) * .25 = **$316.13** ( using this homeowner's average weighted value )
-* ($1,374.48 * .92) * .35 = **$442.58** ( using this homeowner's median weighted value )
 
 * Homeowner Annual LCS Material Breach Cost * Total Homeowners = Annual LCS Material Breach Cost
 * $202.32 * 85 = **$17,197.20**
 * $316.13 * 85 = **$26,871.05** ( using this homeowner's annual average LCS material breach cost )
-* $442.58 * 85 = **$37,619.30** ( using this homeowner's annual median LCS material breach cost )
 
 * Annual LCS Material Breach Cost * Juniper Contract Duration in Years = To Date LCS Material Breach Cost
 * $17,197.20 * 2.5 / 3.0 = **$42,993.00** / **$51, 591.60**
 * $26,871.05 * 2.5 / 3.0 = **$67,177.63** / **$80,613.15**
-* $37,619.30 * 2.5 / 3.0 = **$94,048.25** / **$112,857.90**
->Annually the WPA, GPS and LCS have ***financially defrauded*** WPA homeowners an ***estimated range*** of: **$17,197.20 to $37,619.30**.
+>Annually the WPA, GPS and LCS have ***financially defrauded*** WPA homeowners an ***estimated range*** of: **$17,197.20 to $26,871.05**.
 
->During the past 3 years, the WPA, GPS and LCS have  ***financially defrauded*** WPA homeowners an ***estimated range*** of: **$42,993 to $112,857.90**.
+>During the past 3 years, the WPA, GPS and LCS have  ***financially defrauded*** WPA homeowners an ***estimated range*** of: **$42,993 to $80,613.15**.
 
 Analysis
 --------
