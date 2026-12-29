@@ -161,7 +161,7 @@ LCS Reports
 
 * Annual This Homeowner's Average LCS Weighted Value ( 1166 / 39 ): **30%**
 * Annual LCS Pass Rate: **8%**
-* Annual LCS Fail Rate: **92%**
+* Annual LCS Fail Rate: **92%** (7 months later, this fail rate would be higher)
 >Detailed reports, with photos, available in evidence package.
 
 Financial Fraud
