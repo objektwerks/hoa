@@ -174,7 +174,7 @@ Financial Fraud
 * ($1,374.48 * .92) * .30 = **$379.36** ( using this homeowner's average weighted value )
 
 * Homeowner Annual LCS Material Breach Cost * Total Homeowners = Annual LCS Material Breach Cost
-* $202.32 * 85 = **$17,197.20**
+* $158.07 * 85 = **$13,435.95**
 * $379.36 * 85 = **$32,245.60** ( using this homeowner's annual average LCS material breach cost )
 
 * Annual LCS Material Breach Cost * Juniper Contract Duration in Years = LCS Material Breach Cost
