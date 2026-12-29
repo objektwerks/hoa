@@ -160,8 +160,8 @@ LCS Reports
 40. Fail : The LCS continues to fail and damage property. Micro-management of LCS workers is still required to get fundamental LCS tasks completed.
 
 * Annual This Homeowner's Average LCS Weighted Value ( 1166 / 39 ): **30%**
-* Annual LCS Pass Rate: **8%**
-* Annual LCS Fail Rate: **92%** (7 months later, this fail rate would be higher)
+* Annual LCS Pass Rate: **8%** (7 months later, ending this December, this pass rate would be lower)
+* Annual LCS Fail Rate: **92%** (7 months later, ending this December, this fail rate would be higher)
 >Detailed reports, with photos, available in evidence package.
 
 Financial Fraud
