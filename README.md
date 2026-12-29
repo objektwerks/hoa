@@ -182,7 +182,9 @@ Financial Fraud
 * $32,245.60 * 2.5 (3.0) = **$80,614.00** (**$96,736.80**)
 >Annually the WPA, GPS and LCS have ***financially defrauded*** WPA homeowners an ***estimated range*** of: **$13,435.95 to $32,245.60**.
 
->During the past 2.5 and 3 years, the WPA, GPS and LCS have ***financially defrauded*** WPA homeowners an ***estimated range*** of: **$33,589.88 to $80,614.00** for **2.5 years** and **$40,307.85 to $96,736.80** for **3 years**.
+>During the past 2.5 years, the WPA, GPS and LCS have ***financially defrauded*** WPA homeowners an ***estimated range*** of: **$33,589.88 to $80,614.00**.
+
+>During the past 3 years, the WPA, GPS and LCS have ***financially defrauded*** WPA homeowners an ***estimated range*** of: **$40,307.85 to $96,736.80** for **3 years**.
 
 Analysis
 --------
