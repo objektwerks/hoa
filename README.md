@@ -88,7 +88,7 @@ LCS Services
 6. 15% : irrigation - monthly and just-in-time maintenance of irrigation system
 7. 1%  : fertilizing - scheduled 4 times a year
 8. 1%  : pesticides - scheduled 4 times a year
->Average LCS Weighted Value: **12.5%**
+>Base Average LCS Weighted Value: **12.5%**
 
 > **Note:** Several reports, detailed below, mistakenly use the term, **trimming**, in lieu of the correct term, **pruning**.
 
