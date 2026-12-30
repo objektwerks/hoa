@@ -161,7 +161,7 @@ LCS Reports
 39. Fail : 2026.5.26 : 20% : WPA edging; contract pruning frequency undefined
 40. Fail : 2026.6.1 - 2026.12.31 : The LCS continues to fail and damage property. Micro-management of LCS workers, by WPA homeowners, when possible, is still required to get fundamental LCS tasks completed. Even then, success is not guaranteed.
 
-* Annual This Homeowner's Average LCS Weighted Value ( 1166 / 39 ): **30%**
+* Average LCS Weighted Value ( total weighted value: 1166 / number of reports: 39 ) = **30%**
 * Annual LCS Pass Rate: **8%**
 * Annual LCS Fail Rate: **92%**
 >Detailed reports, with photos, available in evidence package. **Note**, 7 months later, ending this December, the pass rate would be lower and fail rate higher.
@@ -174,12 +174,12 @@ Financial Fraud
 
 >Calculations:
 * (Homeowner Annual LCS Cost * Annual LCS Fail Rate) * Average LCS Weighted Value = Homeowner Annual LCS Material Breach Cost
-* ($1,374.48 * .92) * .125 = **$158.07**
-* ($1,374.48 * .92) * .30 = **$379.36** ( using this homeowner's average LCS weighted value )
+* ($1,374.48 * .92) * .125 = **$158.07** ( base average LCS weighted value )
+* ($1,374.48 * .92) * .30 = **$379.36** ( actual average LCS weighted value )
 
 * Homeowner Annual LCS Material Breach Cost * Total Homeowners = Annual LCS Material Breach Cost
-* $158.07 * 85 = **$13,435.95**
-* $379.36 * 85 = **$32,245.60** ( using this homeowner's annual average LCS material breach cost )
+* $158.07 * 85 = **$13,435.95** ( base annual average LCS material breach cost )
+* $379.36 * 85 = **$32,245.60** ( actual annual average LCS material breach cost )
 
 * Annual LCS Material Breach Cost * Juniper Contract Duration in Years = LCS Material Breach Cost
 * $13,435.95 * 2.5 (3.0) = **$33,589.88** ( **$40,307.85** )
