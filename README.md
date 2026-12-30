@@ -161,16 +161,15 @@ LCS Reports
 39. Fail : 2026.5.26 : 20% : WPA edging; contract pruning frequency undefined
 40. Fail : 2026.6.1 - 2026.12.31 : The LCS continues to fail and damage property. Micro-management of LCS workers, by WPA homeowners, when possible, is still required to get fundamental LCS tasks completed. Even then, success is not guaranteed.
 
-* Average LCS Weighted Value ( total weighted value: 1166 / number of reports: 39 ) = **30%**
+* Base Average LCS Weighted Value: **12.5%**
+* Acual Average LCS Weighted Value ( total weighted value: 1166 / number of reports: 39 ) = **30%**
 * Annual LCS Pass Rate: **8%**
 * Annual LCS Fail Rate: **92%**
 >Detailed reports, with photos, available in evidence package. **Note**, 7 months later, ending this December, the pass rate would be lower and fail rate higher.
 
 Financial Fraud
 ---------------
->The following calculations are based on the above 39 LCS reports, detailing LCS material breaches of contract with WPA homeowners. It is a rough estimate based on the **Average LCS Weighted Value** of **12.5%**. The true ***financial fraud*** rate is likely higher; but would require a detailed report for each of the 85 WPA homeowners.
-
->As it relates to this homeowner, the **Average LCS Weighted Value** is **30%**.
+>The following calculations are based on the above 39 LCS reports, detailing LCS material breaches of contract with WPA homeowners. It is a rough estimate based on the **Base Average LCS Weighted Value** of **12.5%**. The **Actual Average LCS Weighted Value** is **30%**. The true ***average LCS weight value*** would require a detailed report for each of the 85 WPA homeowners.
 
 >Calculations:
 * (Homeowner Annual LCS Cost * Annual LCS Fail Rate) * Average LCS Weighted Value = Homeowner Annual LCS Material Breach Cost
