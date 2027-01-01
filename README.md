@@ -333,9 +333,9 @@ Source: Google AI
 >All AI engines, like Google AI, follow this basic process:
 1. prompt ( your question )
 2. match ( prompt )
-3. probability ( ... )
-4. filter ( ... )
-5. transform ( ... )
+3. probability ( response )
+4. filter ( response )
+5. transform ( response )
 6. response
 >All AI responses are *non-determinstic*, meaning each *response* to the same *question ( prompt )* can be unique.
 
