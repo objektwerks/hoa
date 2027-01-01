@@ -340,6 +340,6 @@ Source: Google AI
 
 >An AI engine uses statistical pattern matching and probability to generate a response.
 
->All AI responses are *non-determinstic*, meaning each *response* to the same *question ( prompt )* can be unique.
+>All AI responses are *non-deterministic*, meaning each *response* to the same *question ( prompt )* can be unique.
 
 >As we see throughout this report, the AI legal analysis fails in the real world. In other words, there is the law on paper - and then the real world interpretation of said law.
