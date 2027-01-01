@@ -327,3 +327,15 @@ Evidence Package
 >A USB flash drive containing contracts, emails, invoices, notes, photos and reports, available upon request and approval.
 
 >Email ***capehaze@runbox.com*** for an evidence appointment. At the appointed date and time, provide a 2+ GB FAT32 USB 2.0/3.0 compliant flash drive. It will require a few hours to create the evidence flash drive, at which time you will be notified and arrange for a pickup date and time.
+
+Source: Google AI
+-----------------
+>All AI engines, like Google AI, follow this basic process:
+1. prompt ( your question )
+2. match ( prompt )
+3. probability ( ... )
+4. filter ( ... )
+5. transform ( ... )
+6. response
+7. 
+>All AI responses are *non-determinstic*, meaning each *response* to a "question ( prompt ) can be unique.
