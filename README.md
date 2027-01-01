@@ -162,7 +162,7 @@ LCS Reports
 40. Fail : 2026.6.1 - 2026.12.31 : The LCS continues to fail and damage property. Micro-management of LCS workers, by WPA homeowners, when possible, is still required to get fundamental LCS tasks completed. Even then, success is not guaranteed.
 
 * Base Average LCS Weighted Value: **12.5%**
-* Acual Average LCS Weighted Value ( total weighted value: 1166 / number of reports: 39 ) = **30%**
+* Actual Average LCS Weighted Value ( total weighted value: 1166 / number of reports: 39 ) = **30%**
 * Annual LCS Pass Rate: **8%**
 * Annual LCS Fail Rate: **92%**
 >Detailed reports, with photos, available in evidence package. **Note**, 7 months later, ending this December, the pass rate would be lower and fail rate higher.
@@ -337,6 +337,9 @@ Source: Google AI
 4. filter ( response )
 5. transform ( response )
 6. response
+
+>An AI engine uses statistical pattern matching and probability to generate a response.
+
 >All AI responses are *non-determinstic*, meaning each *response* to the same *question ( prompt )* can be unique.
 
 >As we see throughout this report, the AI legal analysis fails in the real world. In other words, there is the law on paper - and then the real world interpretation of said law.
