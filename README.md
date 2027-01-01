@@ -337,5 +337,4 @@ Source: Google AI
 4. filter ( ... )
 5. transform ( ... )
 6. response
-7. 
 >All AI responses are *non-determinstic*, meaning each *response* to a "question ( prompt ) can be unique.
