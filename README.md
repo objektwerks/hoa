@@ -338,3 +338,5 @@ Source: Google AI
 5. transform ( ... )
 6. response
 >All AI responses are *non-determinstic*, meaning each *response* to the same *question ( prompt )* can be unique.
+
+>As we see throughout this report, the AI legal analysis fails in the real world.
