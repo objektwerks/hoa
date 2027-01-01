@@ -338,7 +338,7 @@ Source: Google AI
 5. transform ( response )
 6. response
 
->An AI engine uses statistical pattern matching and probability to generate a response.
+>An AI engine uses statistical pattern matching and probability to generate a response per each question / prompt.
 
 >All AI responses are *non-deterministic*, meaning each *response* to the same *question ( prompt )* can be unique.
 
