@@ -330,8 +330,8 @@ Evidence Package
 
 Source: Google AI
 -----------------
->An AI engine uses statistical pattern matching and probability to generate a response per each question.
+>An AI engine, which is not sentient, uses statistical pattern matching and probability to generate a response to a question.
 
->All AI responses are *non-deterministic*, meaning each *response* to the same *question* can be unique.
+>All AI responses are *non-deterministic*, meaning each *response* to the same *question* can be different over time.
 
 >As we see throughout this report, the AI legal analysis quite often falls short in the real world. In other words, there is the AI interpretation of the law - and then the real world interpretation of the law.
