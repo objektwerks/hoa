@@ -330,14 +330,6 @@ Evidence Package
 
 Source: Google AI
 -----------------
->All AI engines, like Google AI, follow this basic process:
-1. prompt ( question )
-2. match ( prompt )
-3. probability ( response )
-4. filter ( response )
-5. transform ( response )
-6. response
-
 >An AI engine uses statistical pattern matching and probability to generate a response per each question.
 
 >All AI responses are *non-deterministic*, meaning each *response* to the same *question ( prompt )* can be unique.
