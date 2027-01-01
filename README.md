@@ -332,6 +332,6 @@ Source: Google AI
 -----------------
 >An AI engine, which is not sentient, uses statistical pattern matching and probability to generate a response to a question.
 
->All AI responses are *non-deterministic*, meaning each *response* to the same *question* can be different over time. Conversely software is typically *deterministic* with predictable outcomes.
+>All AI responses are *non-deterministic*, meaning each *response* to the same *question* can be different over time. Conversely software logic is nearly always *deterministic* with predictable outcomes, making it useful.
 
 >As we see throughout this report, the AI legal analysis quite often falls short in the real world. In other words, there is the AI interpretation of the law - and then the real world interpretation of the law. Both are flawed.
