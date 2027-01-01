@@ -331,7 +331,7 @@ Evidence Package
 Source: Google AI
 -----------------
 >All AI engines, like Google AI, follow this basic process:
-1. prompt ( your question )
+1. prompt ( question )
 2. match ( prompt )
 3. probability ( response )
 4. filter ( response )
